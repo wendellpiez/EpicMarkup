@@ -87,6 +87,49 @@ Reading it as a pastiche, interestingly enough, makes it akin to Menippean satir
 
 - Architecture, for example Priam's palace in Book 6 220ff
 
+- Fractal structure - granularity - of verse: wall, stone, mortar
+
+- Range maps (design problem) - what will make a revealing range map?
+
+### Plot of the Iliad:
+
+Because Achilles and Agamemnon quarreled, Hector died. (This is both deeply tragic and painfully ironic.)
+
+- \* Because Achilles and Agamemnon quarreled, Achilles would not fight
+
+- Because Achilles would not fight, the Greeks were beaten back
+
+- Because the Greeks were beaten back, Patroclus had to fight
+
+- \* Because Achilles loved his friend, he had to let him (have the same choices as himself)
+
+- Because Patroclus fought, the city was in danger
+
+- Because the city was in danger, Hector had to kill Patroclus
+
+- \* Because Hector killed Patroclus, Achilles had to kill Hector
+
+- Hector died
+
+\* indicates a choice of Achilles
+
+### The question posed
+
+What makes life worth living?
+
+Achilles accepts a brief mortality for everlasting fame. Faced with the choice of a long life, or glory, he chooses glory.
+
+His language did not even have a word for 'glory' the way we mean it. More could be said, but it comes down to this. There are two deaths: the death of life, and the death of life in death. You are not dead the day you have been forgotten. The Iliad is punctuated with points looking forward to a future day when only memories are left. (In Books II and VII, for example, in speeches by Agamemnon and Hector.)
+
+He might not ever have existed, or if he did, it may have been many times. He is real because his desire is so strong.
+
+At the same time as Achilles' life is short, it is painful. It is a life of exultation and of art, but also of resentments and grievance. Achilles is immersed, but this immersion comes with no joy. He perceives the Olympians but has no place among them.
+
+Likewise, as the Iliad starts in the middle and ends before the denouement, its listeneners knew who was doomed (Hector, Achilles, Priam, Agamememnon) and who would go on to live an uneasy life (Meneaus, Helen, Andromache).
+
+There is joy in Homer, but it is not found among the Achaian heroes: they show only power, *force* (Simone Weil).
+
+
 
 ---
 
